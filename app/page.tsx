@@ -16,7 +16,7 @@ export default function SubhikshaAgroWebsite() {
       title: "Nursery Development",
       desc: "High-quality coffee, arecanut, and pepper planting material for sustainable plantation growth.",
       image:
-        "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?q=80&w=1200&auto=format&fit=crop",
+        "/images/nursery.png",
     },
     {
       title: "Post Harvest Processing",
@@ -26,10 +26,10 @@ export default function SubhikshaAgroWebsite() {
   ];
 
   const stats = [
-    { label: "Operational Land", value: "70 Acres" },
-    { label: "Expansion Target", value: "270 Acres" },
+    { label: "Operational Land", value: "120+ Acres" },
+    { label: "Expansion Target", value: "500+ Acres" },
     { label: "Workers", value: "45+" },
-    { label: "Funding Requirement", value: "₹5 Cr" },
+    { label: "Satisfied Planters", value: "10+" },
   ];
 
   return (
@@ -62,14 +62,12 @@ export default function SubhikshaAgroWebsite() {
             </div>
 
             <h1 className="mb-6 text-3xl font-bold leading-tight text-white sm:text-5xl md:text-7xl">
-              Restoring Neglected Plantations Through Scientific Farming
+              Restoring Underproductive Plantations Through Scientific Farming
             </h1>
 
             <p className="mx-auto mb-8 max-w-3xl px-2 text-base leading-7 text-gray-200 sm:text-lg md:text-xl">
-              Subhiksha Agro Venture is a climate-resilient plantation
-              rehabilitation and integrated agri value-chain enterprise focused
-              on restoring coffee, arecanut, and black pepper plantations in
-              Karnataka’s Western Ghats.
+              Subhiksha Agro Venture is a climate-resilient plantation rehabilitation and integrated agri value-chain enterprise focused on restoring coffee, arecanut, and black pepper plantations in Karnataka’s Western Ghats.
+From land rehabilitation to harvest management, we handle the complete plantation ecosystem — giving plantation owners the confidence, stability, and peace of mind that their land is in expert hands.
             </p>
 
             <div className="mb-10 text-lg font-medium italic text-green-300 sm:text-xl">
@@ -77,9 +75,12 @@ export default function SubhikshaAgroWebsite() {
             </div>
 
             <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <button className="rounded-2xl bg-green-600 px-6 py-3 text-base font-semibold text-white shadow-xl transition hover:bg-green-700 sm:px-8 sm:py-4 sm:text-lg">
-                Explore Our Mission
-              </button>
+              <a
+                 href="#mission"
+                 className="rounded-2xl bg-green-600 px-6 py-3 text-base font-semibold text-white shadow-xl transition hover:bg-green-700 sm:px-8 sm:py-4 sm:text-lg"
+                    >               
+               Explore Our Mission
+                </a>
 
               <button className="rounded-2xl border border-white/30 bg-white/10 px-6 py-3 text-base font-semibold text-white backdrop-blur transition hover:bg-white/20 sm:px-8 sm:py-4 sm:text-lg">
                 Partner With Us
@@ -126,7 +127,130 @@ export default function SubhikshaAgroWebsite() {
           </div>
         </div>
       </section>
+{/* MISSION SECTION */}
+<section
+  id="mission"
+  className="relative overflow-hidden bg-[#f7f4ea] py-16 sm:py-24"
+>
+  <div className="absolute inset-0 opacity-10">
+    <img
+      src="/images/mission-bg.jpg"
+      alt="Mission Background"
+      className="h-full w-full object-cover"
+    />
+  </div>
 
+  <div className="relative mx-auto max-w-7xl px-6">
+    <div className="mb-14 text-center">
+      <div className="mb-4 text-sm font-semibold uppercase tracking-[0.3em] text-green-700">
+        Explore Our Mission
+      </div>
+
+      <h2 className="mx-auto mb-6 max-w-5xl text-3xl font-bold leading-tight text-gray-900 sm:text-4xl md:text-5xl">
+        Reviving the Western Ghats Plantation Ecosystem Through Scientific Farming
+      </h2>
+
+      <p className="mx-auto max-w-4xl text-base leading-8 text-gray-700 sm:text-lg">
+        Subhiksha Agro Venture was created with a mission to restore
+        underutilized plantation ecosystems in the Malnad region while proving
+        that climate-resilient scientific farming can become both profitable
+        and sustainable for future generations.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
+      <div className="rounded-3xl bg-white p-8 shadow-xl sm:p-10">
+        <div className="mb-5 text-2xl font-bold text-green-700">
+          Why We Started
+        </div>
+
+        <div className="space-y-5 text-base leading-8 text-gray-700 sm:text-lg">
+          <p>
+            Across the Western Ghats region, many fertile plantations are
+            gradually becoming underproductive due to rising labour shortages,
+            climate uncertainty, increasing cultivation costs, and declining
+            yields.
+          </p>
+
+          <p>
+            Younger generations are moving towards urban jobs while traditional
+            plantation knowledge is slowly reducing. Many plantation owners are
+            finding it difficult to maintain coffee, arecanut, and black pepper
+            farms using modern scientific cultivation methods.
+          </p>
+
+          <p>
+            Subhiksha Agro Venture emerged from firsthand experience facing
+            these challenges in the Malnad region. Instead of allowing fertile
+            plantation ecosystems to lose productivity, we developed a
+            scientific plantation rehabilitation model focused on restoring
+            long-term sustainability, productivity, and profitability.
+          </p>
+        </div>
+      </div>
+
+      <div className="rounded-3xl bg-green-900 p-8 text-white shadow-2xl sm:p-10">
+        <div className="mb-5 text-2xl font-bold text-green-300">
+          Our Mission
+        </div>
+
+        <div className="space-y-5 text-base leading-8 text-green-50 sm:text-lg">
+          <p>
+            Our mission is to transform underutilized plantations into
+            productive, climate-resilient ecosystems through scientific farming
+            practices, centralized plantation management, nursery development,
+            and post-harvest value addition.
+          </p>
+
+          <p>
+            We aim to create a sustainable agricultural ecosystem where
+            plantation owners, rural workers, and future generations can benefit
+            from profitable and environmentally responsible farming systems.
+          </p>
+
+          <p>
+            Through scientific rehabilitation and premium value-added products,
+            we aspire to build a trusted Western Ghats agricultural brand while
+            strengthening rural livelihoods and restoring confidence in farming
+            as a viable future.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div className="mt-14 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      {[
+        {
+          title: "Scientific Farming",
+          desc: "Applying modern plantation management systems suitable for the Western Ghats ecosystem.",
+        },
+        {
+          title: "Climate Resilience",
+          desc: "Building sustainable farming systems capable of handling changing weather patterns.",
+        },
+        {
+          title: "Rural Livelihoods",
+          desc: "Generating employment and reducing migration from agricultural communities.",
+        },
+        {
+          title: "Sustainable Growth",
+          desc: "Creating long-term value through rehabilitation, nursery infrastructure, and processing.",
+        },
+      ].map((item) => (
+        <div
+          key={item.title}
+          className="rounded-3xl border border-green-100 bg-white p-6 shadow-lg transition hover:-translate-y-1"
+        >
+          <div className="mb-4 text-2xl font-bold text-green-700">
+            {item.title}
+          </div>
+
+          <p className="leading-7 text-gray-700">{item.desc}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
       {/* STATS */}
       <section className="bg-green-50 py-16 sm:py-20">
         <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-6 sm:grid-cols-2 md:grid-cols-4">
@@ -246,30 +370,16 @@ export default function SubhikshaAgroWebsite() {
 
             <div className="space-y-6 text-base leading-8 text-gray-700 sm:text-lg">
               <p>
-                Most neglected plantations currently generate only ₹80,000 to
-                ₹1 lakh per acre annually.
+                Underutilised plantation plots in the Western Ghat region currently producing 
+                only 500–750 kg of dry coffee and 400–600 kg of dry arecanut per acre, 
+                with pepper yields as low as 1 kg per creeper — against a rehabilitated 
+                potential of 1500–2000 kg Dry coffee, 800–900 kg arecanut, and 3–5 kg pepper
+                per creeper under Subhiksha's scientific management.
               </p>
 
-              <p>
-                Through scientific farming, drainage correction, shade
-                management, fertigation, and centralized labour systems, our
-                target is to achieve ₹2.5–3 lakh annual revenue per acre within
-                24 months.
-              </p>
+              
 
-              <div className="rounded-3xl bg-green-50 p-6 sm:p-8">
-                <div className="mb-2 text-sm uppercase tracking-[0.3em] text-green-700">
-                  Target Outcome
-                </div>
-
-                <div className="text-3xl font-bold text-green-800 sm:text-4xl">
-                  ₹2.5–3 Lakhs
-                </div>
-
-                <div className="mt-2 text-gray-600">
-                  Annual Revenue Per Acre After Scientific Rehabilitation
-                </div>
-              </div>
+              
             </div>
           </div>
         </div>
@@ -299,9 +409,9 @@ export default function SubhikshaAgroWebsite() {
 
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
                 {[
-                  "1 Lakh Coffee Plants",
-                  "1 Lakh Arecanut Plants",
-                  "1 Lakh Pepper Plants",
+                  "1 Lakh Coffee Plants Per Year",
+                  "1 Lakh Arecanut Plants Per Year",
+                  "1 Lakh Pepper Plants Per Year",
                 ].map((item) => (
                   <div
                     key={item}
@@ -339,7 +449,7 @@ export default function SubhikshaAgroWebsite() {
         <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-4">
           {[
             {
-              title: "270 Acres",
+              title: "500 Acres",
               desc: "Target plantation restoration",
             },
             {
